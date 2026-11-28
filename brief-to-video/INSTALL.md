@@ -16,4 +16,15 @@ Each run writes `runs/<runId>/` and exports `outputs/<brief>/final.mp4`, `traces
 
 **Cost:** generation calls fal and spends fal credit: about $0.60 to $1.60 a run at effort 1 to 2 in our tests, more at higher effort. Set `BRIEF_TO_VIDEO_MIN_BALANCE` if you want a hard stop.
 
+## Why this exists
+
+We built this as a skill because that is where the demand is. In the [skill-sets.md](https://skill-sets.md) directory data (snapshot 28 November 2026):
+
+- Video generation skills gained more installs per skill than any other category: 3,716 each in seven days, flagged "few skills for the demand".
+- The category held 30.7 million installs across only 270 skills (about 85,600 per skill), up 11.2% in 30 days.
+- Marketing skills, the other category this skill sits in, were up 30.5% in 30 days.
+- 164 of those 270 video generation skills had arrived in the previous 30 days, so the gap is closing.
+
+Installs are not usage or quality. This skill's answer to quality is the validation loop: stills, clips and the final cut are checked against the brief and real product photos, and failures are regenerated.
+
 Created during [No Slop Allowed](https://luma.com/x0qhqiyl), a 36 Labs × fal hackathon (28 November 2026), as Recliner: https://github.com/sneldao/recliner
