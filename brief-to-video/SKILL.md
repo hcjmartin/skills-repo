@@ -1,8 +1,8 @@
 ---
 name: brief-to-video
-description: Turn a brief into a finished, validated promo video with no further input. Use when the user types /brief-to-video followed by free text ("new content for <product>") or by one or more brief files or a folder of briefs (headless; several briefs run in parallel). Finds proven reference videos, writes and scores distinct creative goals, generates clips on fal, validates and retries them, composes, validates and exports final.mp4 plus traces.json.
+description: "Turn a brief into a finished, validated promo video with no further input. Use when the user types /brief-to-video followed by free text (\"new content for <product>\") or by one or more brief files or a folder of briefs (headless; several briefs run in parallel). Finds proven reference videos, writes and scores distinct creative goals, generates clips on fal, validates and retries them, composes, validates and exports final.mp4 plus traces.json."
 license: MIT
-compatibility: Runs locally in an agent session with shell access. Requires Node.js 22+, ffmpeg and a fal API key (FAL_KEY). Recommended: Blender, yt-dlp, rsvg-convert, Python 3.11+.
+compatibility: "Runs locally in an agent session with shell access. Requires Node.js 22+, ffmpeg and a fal API key (FAL_KEY). Recommended: Blender, yt-dlp, rsvg-convert, Python 3.11+."
 ---
 
 # /brief-to-video
